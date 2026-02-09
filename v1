@@ -1,0 +1,28 @@
+# this program calculates the shipping costs 
+weight = 5
+#ground shipping
+if weight <=2:
+  cost = weight * 1.50 + 20.00
+elif  weight <=2 or 6:
+  cost = weight * 3.00 + 20.00
+elif weight <=6 or 10:
+  cost = weight * 4.00 + 20.00
+else :
+  cost = weight * 4.75 + 20.00
+
+# priemium cost
+Premium_cost = cost + 125.00
+
+if weight <=2:
+  drone_cost = weight * 4.50 
+elif  weight <=2 or 6:
+  drone_cost = weight * 9.00 
+elif weight <=6 or 10:
+  drone_cost = weight * 12.00 
+else :
+  drone_cost = weight * 14.25 
+#drone_shipping cost
+ 
+print("Ground shipping $", cost)
+print("preimium cost $", Premium_cost)
+print("Drone shipping cost $",drone_cost)
